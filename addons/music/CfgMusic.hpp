@@ -2097,4 +2097,19 @@ class CfgMusic
 		duration=271;
 		musicClass = QGVAR(Kyoptic);
 	};
+	class GVAR(Song_299)
+	{
+		name = "[Plaquer] SKÁLD - Rún";
+		sound[] = {QPATHTOF(data\plaquer\SKÁLD - Rún.ogg), 1, 1};
+		duration=180;
+		musicClass = QGVAR(Plaquer);
+	};
+	class GVAR(Song_300)
+	{
+		name = "[Plaquer] Tom Sawyer - Rush";
+		sound[] = {QPATHTOF(data\plaquer\Tom Sawyer - Rush.ogg), 1, 1};
+		duration=274;
+		musicClass = QGVAR(Plaquer);
+	};
+
 };
