@@ -2097,4 +2097,39 @@ class CfgMusic
 		duration=271;
 		musicClass = QGVAR(Kyoptic);
 	};
+	class GVAR(Song_299)
+	{
+		name = "[Plaquer] Rún - SKÁLD";
+		sound[] = {QPATHTOF(data\plaquer\Rún - SKÁLD.ogg), 1, 1};
+		duration=180;
+		musicClass = QGVAR(Plaquer);
+	};
+	class GVAR(Song_300)
+	{
+		name = "[Plaquer] Tom Sawyer - Rush";
+		sound[] = {QPATHTOF(data\plaquer\Tom Sawyer - Rush.ogg), 1, 1};
+		duration=274;
+		musicClass = QGVAR(Plaquer);
+	};
+	class GVAR(Song_301)
+	{
+		name = "[Plaquer] Power - Kanye West";
+		sound[] = {QPATHTOF(data\plaquer\Power - Kanye West.ogg), 1, 1};
+		duration=292;
+		musicClass = QGVAR(Plaquer);
+	};
+	class GVAR(Song_302)
+	{
+		name = "[Plaquer] Sabotage - Beastie Boys";
+		sound[] = {QPATHTOF(data\plaquer\Sabotage - Beastie Boys.ogg), 1, 1};
+		duration=178;
+		musicClass = QGVAR(Plaquer);
+	};
+	class GVAR(Song_303)
+	{
+		name = "[Plaquer] Something Lethal - B-Coe";
+		sound[] = {QPATHTOF(data\plaquer\Something Lethal - B-Coe.ogg), 1, 1};
+		duration=121;
+		musicClass = QGVAR(Plaquer);
+	};
 };
