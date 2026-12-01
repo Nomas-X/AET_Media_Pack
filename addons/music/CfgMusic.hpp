@@ -2099,8 +2099,8 @@ class CfgMusic
 	};
 	class GVAR(Song_299)
 	{
-		name = "[Plaquer] Rún - SKÁLD";
-		sound[] = {QPATHTOF(data\plaquer\Rún - SKÁLD.ogg), 1, 1};
+		name = "[Plaquer] Run - SKALD";
+		sound[] = {QPATHTOF(data\plaquer\Run - SKALD.ogg), 1, 1};
 		duration=180;
 		musicClass = QGVAR(Plaquer);
 	};
