@@ -2132,4 +2132,39 @@ class CfgMusic
 		duration=121;
 		musicClass = QGVAR(Plaquer);
 	};
+	class GVAR(Song_304)
+	{
+		name = "[Esmeray] Being a Man";
+		sound[] = {QPATHTOF(data\esmeray\Being a Man.ogg), 1, 1};
+		duration=351;
+		musicClass = QGVAR(Esmeray);
+	};
+	class GVAR(Song_305)
+	{
+		name = "[Esmeray] Chimera 02";
+		sound[] = {QPATHTOF(data\esmeray\Chimera 02.ogg), 1, 1};
+		duration=124;
+		musicClass = QGVAR(Esmeray);
+	};
+	class GVAR(Song_306)
+	{
+		name = "[Esmeray] Chimera 03";
+		sound[] = {QPATHTOF(data\esmeray\Chimera 03.ogg), 1, 1};
+		duration=182;
+		musicClass = QGVAR(Esmeray);
+	};
+	class GVAR(Song_307)
+	{
+		name = "[Esmeray] Destination";
+		sound[] = {QPATHTOF(data\esmeray\Destination.ogg), 1, 1};
+		duration=233;
+		musicClass = QGVAR(Esmeray);
+	};
+	class GVAR(Song_308)
+	{
+		name = "[Esmeray] There Is Hope";
+		sound[] = {QPATHTOF(data\esmeray\There Is Hope.ogg), 1, 1};
+		duration=150;
+		musicClass = QGVAR(Esmeray);
+	};
 };
