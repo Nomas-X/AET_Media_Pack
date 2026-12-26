@@ -2237,4 +2237,39 @@ class CfgMusic
 		duration=198;
 		musicClass = QGVAR(Tiny);
 	};
+	class GVAR(Song_319)
+	{
+		name = "[Tiny] Brother - Alexander Marshal";
+		sound[] = {QPATHTOF(data\tiny\Brother - Alexander Marshal.ogg),1,1};
+		duration=188;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_320)
+	{
+		name = "[Tiny] Calm Night - Kino";
+		sound[] = {QPATHTOF(data\tiny\Calm Night - Kino.ogg),1,1};
+		duration=383;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_321)
+	{
+		name = "[Tiny] Gruppa Krovi - Kino";
+		sound[] = {QPATHTOF(data\tiny\Gruppa Krovi - Kino.ogg),1,1};
+		duration=285;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_322)
+	{
+		name = "[Tiny] Swallowing Dust - Alexander Doroshenko";
+		sound[] = {QPATHTOF(data\tiny\Swallowing Dust - Alexander Doroshenko.ogg),1,1};
+		duration=347;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_323)
+	{
+		name = "[Tiny] This Is War (Synthwave Mix) - c7ph3r";
+		sound[] = {QPATHTOF(data\tiny\This Is War (Synthwave Mix) - c7ph3r.ogg),1,1};
+		duration=105;
+		musicClass = QGVAR(Tiny);
+	};
 };
