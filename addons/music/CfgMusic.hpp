@@ -2167,4 +2167,109 @@ class CfgMusic
 		duration=150;
 		musicClass = QGVAR(Esmeray);
 	};
+	class GVAR(Song_309)
+	{
+		name = "[Tiny] Archange - Ace Combat 7";
+		sound[] = {QPATHTOF(data\tiny\Archange - Ace Combat 7.ogg),1,1};
+		duration=267;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_310)
+	{
+		name = "[Tiny] Cold War Games - Gabriel Lewis";
+		sound[] = {QPATHTOF(data\tiny\Cold War Games - Gabriel Lewis.ogg),1,1};
+		duration=142;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_311)
+	{
+		name = "[Tiny] Consequence of Power - Project Wingman";
+		sound[] = {QPATHTOF(data\tiny\Consequence of Power - Project Wingman.ogg),1,1};
+		duration=126;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_312)
+	{
+		name = "[Tiny] Descendants - Project Wingman F59";
+		sound[] = {QPATHTOF(data\tiny\Descendants - Project Wingman F59.ogg),1,1};
+		duration=268;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_313)
+	{
+		name = "[Tiny] Frontline 59 - Project Wingman F59";
+		sound[] = {QPATHTOF(data\tiny\Frontline 59 - Project Wingman F59.ogg),1,1};
+		duration=174;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_314)
+	{
+		name = "[Tiny] Interdiction - War Thunder";
+		sound[] = {QPATHTOF(data\tiny\Interdiction - War Thunder.ogg),1,1};
+		duration=276;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_315)
+	{
+		name = "[Tiny] Mobilization - Project Wingman F59";
+		sound[] = {QPATHTOF(data\tiny\Mobilization - Project Wingman F59.ogg),1,1};
+		duration=98;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_316)
+	{
+		name = "[Tiny] Sitrep - Project Wingman F59";
+		sound[] = {QPATHTOF(data\tiny\Sitrep - Project Wingman F59.ogg),1,1};
+		duration=122;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_317)
+	{
+		name = "[Tiny] Tarmac Tone - Project Wingman F59";
+		sound[] = {QPATHTOF(data\tiny\Tarmac Tone - Project Wingman F59.ogg),1,1};
+		duration=78;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_318)
+	{
+		name = "[Tiny] The Cascadian Conflict - Project Wingman F59";
+		sound[] = {QPATHTOF(data\tiny\The Cascadian Conflict - Project Wingman F59.ogg),1,1};
+		duration=198;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_319)
+	{
+		name = "[Tiny] Brother - Alexander Marshal";
+		sound[] = {QPATHTOF(data\tiny\Brother - Alexander Marshal.ogg),1,1};
+		duration=188;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_320)
+	{
+		name = "[Tiny] Calm Night - Kino";
+		sound[] = {QPATHTOF(data\tiny\Calm Night - Kino.ogg),1,1};
+		duration=383;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_321)
+	{
+		name = "[Tiny] Gruppa Krovi - Kino";
+		sound[] = {QPATHTOF(data\tiny\Gruppa Krovi - Kino.ogg),1,1};
+		duration=285;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_322)
+	{
+		name = "[Tiny] Swallowing Dust - Alexander Doroshenko";
+		sound[] = {QPATHTOF(data\tiny\Swallowing Dust - Alexander Doroshenko.ogg),1,1};
+		duration=347;
+		musicClass = QGVAR(Tiny);
+	};
+	class GVAR(Song_323)
+	{
+		name = "[Tiny] This Is War (Synthwave Mix) - c7ph3r";
+		sound[] = {QPATHTOF(data\tiny\This Is War (Synthwave Mix) - c7ph3r.ogg),1,1};
+		duration=105;
+		musicClass = QGVAR(Tiny);
+	};
 };
